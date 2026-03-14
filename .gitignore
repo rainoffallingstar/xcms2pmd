@@ -1,0 +1,15 @@
+localdata/raw/*
+!localdata/raw/.gitkeep
+
+localdata/out/*
+!localdata/out/.gitkeep
+localdata/samples.csv
+localdata/samples.tsv
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS
+.DS_Store

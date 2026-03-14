@@ -1,0 +1,8 @@
+sample_name,sample_group
+raw/DA/sample1.mzML,control
+raw/DA/sample2.mzML,control
+raw/DA/sample3.mzML,control
+raw/DA/sample4.mzML,KO
+raw/DA/sample5.mzML,KO
+raw/DA/sample6.mzML,KO
+
