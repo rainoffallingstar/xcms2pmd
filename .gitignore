@@ -3,6 +3,9 @@ localdata/raw/*
 
 localdata/out/*
 !localdata/out/.gitkeep
+
+localdata/example/*
+!localdata/example/.gitkeep
 localdata/samples.csv
 localdata/samples.tsv
 
